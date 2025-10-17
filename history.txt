@@ -2,3 +2,4 @@
 2025-03-01 12:11:01 add integration tests
 2025-07-05 13:18:58 fix bug
 2025-04-19 21:56:11 fix misconfiguration
+2025-10-17 21:18:49 fix crash issue
